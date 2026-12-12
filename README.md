@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/shivam9893/leetcode-submission/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shivam9893/leetcode-submission/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Matrix
 |  |
@@ -68,10 +69,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/shivam9893/leetcode-submission/tree/master/0125-valid-palindrome) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivam9893/leetcode-submission/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/shivam9893/leetcode-submission/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/shivam9893/leetcode-submission/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [3983-subsequence-after-one-replacement](https://github.com/shivam9893/leetcode-submission/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivam9893/leetcode-submission/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/shivam9893/leetcode-submission/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/shivam9893/leetcode-submission/tree/master/1910-remove-all-occurrences-of-a-substring) |
 <!---LeetCode Topics End-->

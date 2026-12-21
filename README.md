@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/shivam9893/leetcode-submission/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/shivam9893/leetcode-submission/tree/master/0268-missing-number) |
 | [0539-minimum-time-difference](https://github.com/shivam9893/leetcode-submission/tree/master/0539-minimum-time-difference) |
+| [2162-minimum-cost-to-set-cooking-time](https://github.com/shivam9893/leetcode-submission/tree/master/2162-minimum-cost-to-set-cooking-time) |
 ## Hash Table
 |  |
 | ------- |
@@ -93,4 +94,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0647-palindromic-substrings](https://github.com/shivam9893/leetcode-submission/tree/master/0647-palindromic-substrings) |
+## Enumeration
+|  |
+| ------- |
+| [2162-minimum-cost-to-set-cooking-time](https://github.com/shivam9893/leetcode-submission/tree/master/2162-minimum-cost-to-set-cooking-time) |
 <!---LeetCode Topics End-->

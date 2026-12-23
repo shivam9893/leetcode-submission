@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/shivam9893/leetcode-submission/tree/master/0539-minimum-time-difference) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shivam9893/leetcode-submission/tree/master/0852-peak-index-in-a-mountain-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shivam9893/leetcode-submission/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/shivam9893/leetcode-submission/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 ## Two Pointers
 |  |
 | ------- |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/shivam9893/leetcode-submission/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/shivam9893/leetcode-submission/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2325-decode-the-message](https://github.com/shivam9893/leetcode-submission/tree/master/2325-decode-the-message) |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/shivam9893/leetcode-submission/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [3983-subsequence-after-one-replacement](https://github.com/shivam9893/leetcode-submission/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
@@ -100,4 +102,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2162-minimum-cost-to-set-cooking-time](https://github.com/shivam9893/leetcode-submission/tree/master/2162-minimum-cost-to-set-cooking-time) |
+## Prefix Sum
+|  |
+| ------- |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/shivam9893/leetcode-submission/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 <!---LeetCode Topics End-->

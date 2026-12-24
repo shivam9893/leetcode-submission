@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/shivam9893/leetcode-submission/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/shivam9893/leetcode-submission/tree/master/0268-missing-number) |
 | [0539-minimum-time-difference](https://github.com/shivam9893/leetcode-submission/tree/master/0539-minimum-time-difference) |
+| [0791-custom-sort-string](https://github.com/shivam9893/leetcode-submission/tree/master/0791-custom-sort-string) |
 ## Quicksort
 |  |
 | ------- |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/shivam9893/leetcode-submission/tree/master/0268-missing-number) |
+| [0791-custom-sort-string](https://github.com/shivam9893/leetcode-submission/tree/master/0791-custom-sort-string) |
 | [2325-decode-the-message](https://github.com/shivam9893/leetcode-submission/tree/master/2325-decode-the-message) |
 ## Binary Search
 |  |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/shivam9893/leetcode-submission/tree/master/0539-minimum-time-difference) |
 | [0647-palindromic-substrings](https://github.com/shivam9893/leetcode-submission/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/shivam9893/leetcode-submission/tree/master/0680-valid-palindrome-ii) |
+| [0791-custom-sort-string](https://github.com/shivam9893/leetcode-submission/tree/master/0791-custom-sort-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivam9893/leetcode-submission/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/shivam9893/leetcode-submission/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/shivam9893/leetcode-submission/tree/master/1910-remove-all-occurrences-of-a-substring) |

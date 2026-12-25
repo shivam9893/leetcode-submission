@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/shivam9893/leetcode-submission/tree/master/0268-missing-number) |
 | [0539-minimum-time-difference](https://github.com/shivam9893/leetcode-submission/tree/master/0539-minimum-time-difference) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shivam9893/leetcode-submission/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0890-find-and-replace-pattern](https://github.com/shivam9893/leetcode-submission/tree/master/0890-find-and-replace-pattern) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shivam9893/leetcode-submission/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/shivam9893/leetcode-submission/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 ## Two Pointers
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/shivam9893/leetcode-submission/tree/master/0268-missing-number) |
 | [0791-custom-sort-string](https://github.com/shivam9893/leetcode-submission/tree/master/0791-custom-sort-string) |
+| [0890-find-and-replace-pattern](https://github.com/shivam9893/leetcode-submission/tree/master/0890-find-and-replace-pattern) |
 | [2325-decode-the-message](https://github.com/shivam9893/leetcode-submission/tree/master/2325-decode-the-message) |
 ## Binary Search
 |  |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/shivam9893/leetcode-submission/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/shivam9893/leetcode-submission/tree/master/0680-valid-palindrome-ii) |
 | [0791-custom-sort-string](https://github.com/shivam9893/leetcode-submission/tree/master/0791-custom-sort-string) |
+| [0890-find-and-replace-pattern](https://github.com/shivam9893/leetcode-submission/tree/master/0890-find-and-replace-pattern) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivam9893/leetcode-submission/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/shivam9893/leetcode-submission/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/shivam9893/leetcode-submission/tree/master/1910-remove-all-occurrences-of-a-substring) |

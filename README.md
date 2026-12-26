@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/shivam9893/leetcode-submission/tree/master/0539-minimum-time-difference) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shivam9893/leetcode-submission/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0890-find-and-replace-pattern](https://github.com/shivam9893/leetcode-submission/tree/master/0890-find-and-replace-pattern) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/shivam9893/leetcode-submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shivam9893/leetcode-submission/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/shivam9893/leetcode-submission/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 ## Two Pointers
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/shivam9893/leetcode-submission/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/shivam9893/leetcode-submission/tree/master/0268-missing-number) |
 | [0539-minimum-time-difference](https://github.com/shivam9893/leetcode-submission/tree/master/0539-minimum-time-difference) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/shivam9893/leetcode-submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2162-minimum-cost-to-set-cooking-time](https://github.com/shivam9893/leetcode-submission/tree/master/2162-minimum-cost-to-set-cooking-time) |
 ## Hash Table
 |  |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/shivam9893/leetcode-submission/tree/master/0048-rotate-image) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/shivam9893/leetcode-submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## Ternary Search
 |  |
 | ------- |
@@ -87,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shivam9893/leetcode-submission/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/shivam9893/leetcode-submission/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/shivam9893/leetcode-submission/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2125-number-of-laser-beams-in-a-bank](https://github.com/shivam9893/leetcode-submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2325-decode-the-message](https://github.com/shivam9893/leetcode-submission/tree/master/2325-decode-the-message) |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/shivam9893/leetcode-submission/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
 | [3983-subsequence-after-one-replacement](https://github.com/shivam9893/leetcode-submission/tree/master/3983-subsequence-after-one-replacement) |

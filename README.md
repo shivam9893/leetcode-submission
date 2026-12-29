@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/shivam9893/leetcode-submission/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/shivam9893/leetcode-submission/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/shivam9893/leetcode-submission/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/shivam9893/leetcode-submission/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/shivam9893/leetcode-submission/tree/master/0268-missing-number) |
 | [0539-minimum-time-difference](https://github.com/shivam9893/leetcode-submission/tree/master/0539-minimum-time-difference) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shivam9893/leetcode-submission/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/shivam9893/leetcode-submission/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/shivam9893/leetcode-submission/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/shivam9893/leetcode-submission/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/shivam9893/leetcode-submission/tree/master/0268-missing-number) |
 | [0539-minimum-time-difference](https://github.com/shivam9893/leetcode-submission/tree/master/0539-minimum-time-difference) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/shivam9893/leetcode-submission/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -111,9 +113,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/shivam9893/leetcode-submission/tree/master/0204-count-primes) |
 | [2162-minimum-cost-to-set-cooking-time](https://github.com/shivam9893/leetcode-submission/tree/master/2162-minimum-cost-to-set-cooking-time) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/shivam9893/leetcode-submission/tree/master/2391-minimum-amount-of-time-to-collect-garbage) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shivam9893/leetcode-submission/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shivam9893/leetcode-submission/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shivam9893/leetcode-submission/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/shivam9893/leetcode-submission/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->

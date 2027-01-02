@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/shivam9893/leetcode-submission/tree/master/0004-median-of-two-sorted-arrays) |
 | [0048-rotate-image](https://github.com/shivam9893/leetcode-submission/tree/master/0048-rotate-image) |
 | [0075-sort-colors](https://github.com/shivam9893/leetcode-submission/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/shivam9893/leetcode-submission/tree/master/0189-rotate-array) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/shivam9893/leetcode-submission/tree/master/0004-median-of-two-sorted-arrays) |
 | [0268-missing-number](https://github.com/shivam9893/leetcode-submission/tree/master/0268-missing-number) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shivam9893/leetcode-submission/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Bit Manipulation
@@ -135,4 +137,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/shivam9893/leetcode-submission/tree/master/0204-count-primes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/shivam9893/leetcode-submission/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
